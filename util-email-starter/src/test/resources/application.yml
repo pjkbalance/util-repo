@@ -1,0 +1,15 @@
+spring:
+  mail:
+    host: smtp.163.com
+    port: 465
+    username: pjkbalance@163.com
+    password: UWsVM32J5jg5EyeQ
+    default-encoding: UTF-8
+    protocol: smtps
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: false

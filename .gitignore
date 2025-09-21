@@ -1,0 +1,50 @@
+HELP.md
+target/
+.mvn/
+mvnw
+mvnw.cmd
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+logs/
+.env
+
+# Ignore Redis data
+volumes/redis/data
+volumes/redis/logs
+
+# Ignore MySQL data
+volumes/mysql/backup
+volumes/mysql/data
+volumes/mysql/logs
+volumes/mysql/sql
+
+tmp/

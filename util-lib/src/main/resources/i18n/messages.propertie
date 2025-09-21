@@ -1,0 +1,7 @@
+email.toList.empty=The email recipient list cannot be empty.
+email.subject.empty=The email subject cannot be empty.
+email.error.build.message=An unexpected error occurred while building the email message.
+email.error.unexpected=An unexpected error occurred while sending the email.
+
+json.error.serialization=An error occurred during JSON serialization.
+json.error.deserialization=An error occurred during JSON deserialization.
